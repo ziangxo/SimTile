@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SIM 磁贴</string>
+    <string name="tile_sim1">SIM 1</string>
+    <string name="tile_sim2">SIM 2</string>
+    <string name="guide_text">1. 在「权限设置」里授予电话权限、修改系统设置和后台弹出界面权限\n2. 启动 Shizuku 并回到本 App 授权\n3. 下拉控制中心 → 编辑 → 添加 SIM 1 / SIM 2 磁贴\n4. 点击磁贴即可启用/禁用对应 SIM 卡</string>
+    <string name="troubleshoot_text">若磁贴点击无反应，请检查「权限设置」中的四项权限是否都已开启；ColorOS 需特别注意「后台弹出界面」权限。</string>
+</resources>
